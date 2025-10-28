@@ -1,0 +1,45 @@
+* {
+    --background-color: #000000;
+    --color: #f89e20;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+    color: var(--color);
+}
+
+.cards {
+    height:50px;
+    width: 50px;
+}
+
+.navbar {
+    border: 3px white solid;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.navbar li {
+    list-style: none;
+    border: white solid;
+    padding: 5px;
+    border-radius:20px;
+
+}
+
+.navbar a {
+    color:white;
+    text-decoration:none;
+}
+
+.navbar a:hover {
+    color: rgb(255, 153, 0);
+    scale: 2;
+}
